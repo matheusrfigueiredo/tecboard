@@ -1,0 +1,119 @@
+/*
+IMPORTANDO FONTES EXTERNAS
+@font-face {
+font-family: "";
+src: url("");
+format();
+font-weight:"";
+font-display: swap;
+}
+
+*/
+/*RESET DO CSS*/
+* {
+    padding: 0;
+    margin: 0;
+}
+/*
+hexadecimal: #fffff
+nomeada: red
+rgb(255,0,0)
+*/
+
+/*
+font-family: serif;
+font-family: sans-serif;
+font-family: monospace;
+font-family: cursive;
+font-family: fantasy;
+
+OBS: PODEMOS PROCURAR FONTES NO GOOGLE FONTS
+*/
+
+/*ESTILO DO INDEX.HTML*/
+body{
+    background-color: #0E1014;
+    font-family: Arial, sans-serif;
+}
+span {
+    color:#9747FF;
+}
+
+h1{
+   font-size: 64px;
+   font-weight: bold;
+   color:#ffffff;
+   text-align: center;
+   margin-top: 60px;
+}
+
+p{
+    width: 792px;
+    margin-top: 24px;
+    color:#ffffff;
+    font-size: 24px;
+    margin: 24px auto 0;
+    text-align: center;
+}
+
+#logo {
+    margin: 75px 0 0 380px;
+}
+
+#button{
+    display: block;
+    margin: 40px auto;
+    font-size: 24px;
+    width: 340px;
+    text-align: center;
+    text-decoration: none;
+    background-color: #9747FF;
+    padding: 15px 40px;
+    border-radius: 60px;
+    color: #ffffff;
+}
+
+#button:hover{
+    background-color:#8233E8;
+}
+
+#img-cel{
+    display: block;
+    margin: 0 auto;
+    width: 792px;
+    height: 446;
+}
+
+/* DEFINIÇÃO DE DESIGN ADAPTATIVO - MEDIA QUERY */
+
+@media(max-width: 768px){
+
+    #logo{
+        margin: 65px 0 0 60px;
+    }
+    p{
+        width: 648px;
+    }
+}
+
+@media(max-width: 375px){
+    #logo{
+        margin: 32px 0 0 16px;
+    }
+    h1{
+        font-size: 40px;
+    }
+    p{
+        font-size: 20px;
+        width: 340px;
+    }
+    #button{
+        font-size: 20px;
+        width: 250px;
+    }
+    #img-cel{
+        width: 340px;
+        height: 230px;
+    }
+}   
+
